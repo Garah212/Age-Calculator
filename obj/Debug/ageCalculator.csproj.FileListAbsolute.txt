@@ -1,0 +1,11 @@
+C:\Users\Admin\C# toturial\ageCalculator\ageCalculator\bin\Debug\ageCalculator.exe.config
+C:\Users\Admin\C# toturial\ageCalculator\ageCalculator\bin\Debug\ageCalculator.exe
+C:\Users\Admin\C# toturial\ageCalculator\ageCalculator\bin\Debug\ageCalculator.pdb
+C:\Users\Admin\C# toturial\ageCalculator\ageCalculator\obj\Debug\ageCalculator.csproj.AssemblyReference.cache
+C:\Users\Admin\C# toturial\ageCalculator\ageCalculator\obj\Debug\ageCalculator.Form1.resources
+C:\Users\Admin\C# toturial\ageCalculator\ageCalculator\obj\Debug\ageCalculator.Properties.Resources.resources
+C:\Users\Admin\C# toturial\ageCalculator\ageCalculator\obj\Debug\ageCalculator.csproj.GenerateResource.cache
+C:\Users\Admin\C# toturial\ageCalculator\ageCalculator\obj\Debug\ageCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Admin\C# toturial\ageCalculator\ageCalculator\obj\Debug\ageCalculator.exe
+C:\Users\Admin\C# toturial\ageCalculator\ageCalculator\obj\Debug\ageCalculator.pdb
+C:\Users\Admin\C# toturial\ageCalculator\ageCalculator\obj\Debug\ageCalculator.exe.config
